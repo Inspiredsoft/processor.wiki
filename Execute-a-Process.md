@@ -22,5 +22,5 @@ Two utility class are defined to manage a workflow.
         workflowManager.addContextParameter( "key1", value1 ); 
         workflowManager.addContextParameter( "key2", value2 ); 
         workflowManager.execute( "workflow" );
-         System.out.println(  workflowManager.getContextParameter( "key3" ) );
+        System.out.println(  workflowManager.getContextParameter( "key3" ) );
 

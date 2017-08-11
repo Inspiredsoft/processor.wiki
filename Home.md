@@ -3,3 +3,5 @@ Inspired Processor is a java framework to execute an in memory process defining 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/3941297/29208137-1a69add8-7e89-11e7-9b3e-542e079db0ea.png" width="400">
 </p>
+
+A workflow definition can be define dynamically using builders or an xml. Pleas check the test cases in the project test package for some examples.

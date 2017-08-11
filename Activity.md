@@ -1,4 +1,6 @@
-An activity can be any kind of bean that implements the interface `it.inspired.wf.Activity`. According to this interface the bean have to implements a method `execute()` receiving as input a `WorkflowContext`. A veri basic activity bean is a class that sum tho integer numbers:
+An activity can be any kind of bean that implements the interface `it.inspired.wf.Activity`. According to this interface the bean have to implements a method `execute()` receiving as input a `WorkflowContext`. A workflow context is simply a concurrent hashmap, so can be access concurrently from different threads.
+
+A very basic activity bean is a class that sum tho integer numbers:
 
     public class SumActivity implements Activity {
         public WorkflowContext execute(WorkflowContext context) throws Exception {

@@ -13,7 +13,7 @@ A very basic activity bean is a class that sum tho integer numbers:
 
 The activity manipulate the context to get and to set parameter value according to its purpose.
 
-An activity can be also defined delegating the execution to a generic bean. In this case we use a `DelegateActivity`, defining it using a builder:
+An activity can be also defined delegating its execution to a generic bean using a `DelegateActivity`. Therefore a delegate activity similar to the `SumActivity` defined above can be defined delegating its execution to a `Calculator` bean in the following way:
 
     DelegateActivity activity = ActivityBuilder
         .newDelegateActivity( new Calculator() )
@@ -22,3 +22,5 @@ An activity can be also defined delegating the execution to a generic bean. In t
         .parameter("addendum2")
         .resultParameter("sum1")
         .build();
+
+In this case we have to define the method to call and the parameters in the context to use for the invocation. Finally we can set, if necessary, the destination parameter for the invocation result.

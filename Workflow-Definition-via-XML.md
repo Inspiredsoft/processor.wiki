@@ -76,8 +76,7 @@ A Spring based  XML example is:
         </bean>
     </beans>
 
-
-A basic example XML for an automata is:
+The same workflow can be defined using custom XML obtaining a more concise file:
 
     <?xml version="1.0" encoding="UTF-8"?>
     <beans xmlns="http://www.springframework.org/schema/beans"

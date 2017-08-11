@@ -1,0 +1,1 @@
+Inspired Processor is a java framework to execute an in memory process defining a set of activities. It is designed to implement a simple workflow composed of a list of process. Each process are managed by a processor and the activity composing the process are executed in sequential or parallel order.

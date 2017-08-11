@@ -24,62 +24,57 @@ A Spring based  XML example is:
                 </list>
             </property>
             <property name="resultParameter" value="sum1" />
-    </bean>
-    <bean id="activity2" class="it.inspired.wf.impl.DelegateActivity">
-        <property name="delegate" ref="calculator" />
-        <property name="method" value="sum" />
-        <property name="parameters">
-            <list>
-                <value>sum1</value>
-                <value>sum1</value>
-            </list>
-        </property>
-        <property name="resultParameter" value="sum2" />
-	</bean>
-	
-	<bean id="activity3" class="it.inspired.wf.impl.DelegateActivity">
-		<property name="delegate" ref="calculator" />
-		<property name="method" value="mult" />
-		<property name="parameters">
-			<list>
-				<value>addendum1</value>
-				<value>addendum2</value>
-			</list>
-		</property>
-		<property name="resultParameter" value="mult" />
-	</bean>
-
-	<bean id="sequence" class="it.inspired.wf.impl.SequenceProcessor">
-		<property name="activities">
-			<list>
-				<ref bean="activity1" />
-				<ref bean="activity2" />
-			</list>
-		</property>
-		<property name="defaultExceptionHandler" ref="defaultExceptionHandler" />
-	</bean>
-	
-	<bean id="concurrent" class="it.inspired.wf.impl.ConcurrentProcessor">
-		<property name="activities">
-			<list>
-				<ref bean="activity1" />
-				<ref bean="activity3" />
-			</list>
-		</property>
-		<property name="defaultExceptionHandler" ref="defaultExceptionHandler" />
-	</bean>
-	
-	<bean id="workflow" class="it.inspired.wf.impl.WorkflowDefinition">
-		<property name="processors">
-			<list>
-				<ref bean="sequence" />
-				<ref bean="concurrent" />
-			</list>
-		</property>
-		<property name="defaultExceptionHandler" ref="defaultExceptionHandler" />
-	</bean>
-
-</beans>
+        </bean>
+        <bean id="activity2" class="it.inspired.wf.impl.DelegateActivity">
+            <property name="delegate" ref="calculator" />
+            <property name="method" value="sum" />
+            <property name="parameters">
+                <list>
+                    <value>sum1</value>
+                    <value>sum1</value>
+                </list>
+            </property>
+            <property name="resultParameter" value="sum2" />
+        </bean>
+        <bean id="activity3" class="it.inspired.wf.impl.DelegateActivity">
+            <property name="delegate" ref="calculator" />
+            <property name="method" value="mult" />
+            <property name="parameters">
+                <list>
+                    <value>addendum1</value>
+                    <value>addendum2</value>
+                </list>
+            </property>
+            <property name="resultParameter" value="mult" />
+        </bean>
+        <bean id="sequence" class="it.inspired.wf.impl.SequenceProcessor">
+            <property name="activities">
+                <list>
+                    <ref bean="activity1" />
+                    <ref bean="activity2" />
+                </list>
+            </property>
+            <property name="defaultExceptionHandler" ref="defaultExceptionHandler" />
+        </bean>
+        <bean id="concurrent" class="it.inspired.wf.impl.ConcurrentProcessor">
+            <property name="activities">
+                <list>
+                    <ref bean="activity1" />
+                    <ref bean="activity3" />
+                </list>
+            </property>
+            <property name="defaultExceptionHandler" ref="defaultExceptionHandler" />
+        </bean>
+        <bean id="workflow" class="it.inspired.wf.impl.WorkflowDefinition">
+            <property name="processors">
+                <list>
+                    <ref bean="sequence" />
+                    <ref bean="concurrent" />
+                </list>
+            </property>
+            <property name="defaultExceptionHandler" ref="defaultExceptionHandler" />
+        </bean>
+    </beans>
 
 
 A basic example XML for an automata is:

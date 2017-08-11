@@ -1,0 +1,1 @@
+After you have a valid `ProcessDefinition` it is possible to execute all the activities in the defined order simply invoking the method `execute()`.

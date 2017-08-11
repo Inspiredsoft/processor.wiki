@@ -1,4 +1,4 @@
-The definition of the automata is done using a XML file conform to the XML-Schema workflow.xsd that can be found in the project. The XML is parsed using Spring parser since the schema is an extension of the Spring schema (see [Appendix F. Extensible XML authoring](http://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/extensible-xml.html)). Therefore the same workflow can be defined using spring markup language or its extension as defined in workflow.xsd.
+The definition of the automata is done using a XML file conform to the XML-Schema [workflow.xsd](https://github.com/Inspiredsoft/processor/blob/master/src/main/resources/workflow.xsd) that can be found in the project. The XML is parsed using Spring parser since the schema is an extension of the Spring schema (see [Appendix F. Extensible XML authoring](http://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/extensible-xml.html)). Therefore the same workflow can be defined using spring markup language or its extension as defined in workflow.xsd.
 
 A Spring based  XML example is:
 

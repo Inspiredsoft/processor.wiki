@@ -12,3 +12,13 @@ A very basic activity bean is a class that sum tho integer numbers:
     }
 
 The activity manipulate the context to get and to set parameter value according to its purpose.
+
+An activity can be also defined delegating the execution to a generic bean. In this case we use a `DelegateActivity`, defining it using a builder:
+
+    DelegateActivity activity = ActivityBuilder
+        .newDelegateActivity( new Calculator() )
+        .method("sum")
+        .parameter("addendum1")
+        .parameter("addendum2")
+        .resultParameter("sum1")
+        .build();

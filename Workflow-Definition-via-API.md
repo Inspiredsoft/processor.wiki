@@ -28,5 +28,5 @@ Several builder classes are provided to build workflow definitions, processors a
 The resulting process id represented in the following image:
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/3941297/29214434-a0ab58ba-7ea7-11e7-8621-c105e10555eb.png" width="500">
+<img src="https://user-images.githubusercontent.com/3941297/29214434-a0ab58ba-7ea7-11e7-8621-c105e10555eb.png" width="700">
 </p>

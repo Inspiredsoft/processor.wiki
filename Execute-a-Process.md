@@ -11,9 +11,9 @@ Two utility class are defined to manage a workflow.
 
         GenericWorkflowManager workflowManager = new GenericWorkflowManager( workflow );
         workflowManager.addContextParameter( "key1", value ); 
-	workflowManager.addContextParameter( "key2", value );
+        workflowManager.addContextParameter( "key2", value );
         workflowManager.execute();
-        system.out.println(  workflowManager.getContextParameter( "key3" ) );
+        System.out.println(  workflowManager.getContextParameter( "key3" ) );
 
 
 - `XmlWorkflowManager`: load an XML and manages all the workflows and processors defined in it.
